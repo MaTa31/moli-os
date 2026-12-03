@@ -1326,5 +1326,11 @@
   "pilotes.matter_server.eclairement": "Éclairement",
   "pilotes.matter_server.presence": "Présence",
   "pilotes.matter_server.contact": "Contact",
-  "pilotes.matter_server.couleur": "Couleur"
+  "pilotes.matter_server.couleur": "Couleur",
+  "pilotes.z2m.commande": "Commande",
+  "pilotes.z2m.ouverture": "Ouverture",
+  "pilotes.z2m.marche": "Marche",
+  "pilotes.z2m.mode": "Mode",
+  "pilotes.z2m.consigne": "Consigne",
+  "pilotes.z2m.temperature": "Température"
 }
